@@ -129,7 +129,7 @@ The selected model is saved using Joblib.
 ```text
 diabetes-prediction-ml/
 │
-├── Diabetes_Prediction_ML_Project.ipynb
+├── pbl.ipynb
 ├── README.md
 └── diabetes_prediction_model.pkl
 ```
