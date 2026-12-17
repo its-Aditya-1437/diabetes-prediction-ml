@@ -132,7 +132,7 @@ diabetes-prediction-ml/
 ├── pbl.ipynb
 ├── README.md
 ├── diabetes.csv
-└── diabetes_prediction_model.pkl
+└── diabetes_prediction_model (1).pkl
 ```
 
 ## Disclaimer
