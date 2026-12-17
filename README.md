@@ -11,7 +11,7 @@ A Machine Learning project focused on predicting the likelihood of diabetes usin
 | Field | Details |
 |---|---|
 | University | Brainware University |
-| Course | BCA |
+| Course | BCA MAWT|
 | Student Name | Aditya Patra |
 | Student Code | BWU/BCM/24/028 |
 | Subject | Machine Learning |
@@ -142,7 +142,7 @@ This project is developed for educational purposes only. It is not a substitute 
 
 **Developed by:** Aditya Patra  
 **Student Code:** BWU/BCM/24/028  
-**Course:** BCA  
+**Course:** BCA MAWT 
 **Brainware University**
 
 *Machine Learning – Project Based Learning (PBL)*
